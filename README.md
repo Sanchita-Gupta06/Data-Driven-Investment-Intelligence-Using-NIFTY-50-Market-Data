@@ -23,52 +23,6 @@ The system leverages historical NSE market data spanning multiple years and cove
 
 ---
 
-# Key Functionalities
-
-## Market Analytics
-- Historical analysis of NIFTY-50 companies
-- Sector-wise performance exploration
-- Price trend visualization
-- Volatility and return analysis
-
-## Technical Analysis
-Includes major trading indicators such as:
-- RSI
-- MACD
-- Bollinger Bands
-- Moving Averages
-
-## Deep Learning Forecasting
-- LSTM-based stock prediction model
-- Sequential time-series forecasting
-- Actual vs predicted trend visualization
-
-## Portfolio Optimization
-Three investment strategies:
-- Conservative
-- Balanced
-- Aggressive
-
-Features:
-- Weight allocation
-- Return simulation
-- Portfolio comparison
-
-## Financial Risk Modeling
-Risk evaluation using:
-- Sharpe Ratio
-- Value at Risk (VaR)
-- Maximum Drawdown
-- Volatility Metrics
-
-## Explainable Investment Signals
-- BUY recommendations
-- SELL indications
-- HOLD suggestions
-- Feature-based interpretation system
-
----
-
 # Technology Stack
 
 | Category | Technologies |
@@ -85,7 +39,7 @@ Risk evaluation using:
 
 ---
 
-# nstallation & Setup
+# Installation & Setup
 
 ## Clone Repository
 

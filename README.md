@@ -1,221 +1,253 @@
-#  NIFTY-50 Investment Intelligence Platform
+# 📈 AI-Driven NIFTY Market Analytics & Portfolio Intelligence System
 
-An AI-powered investment intelligence platform that transforms 21 years of NIFTY-50 stock market data into actionable investment insights.
+A comprehensive financial analytics platform that transforms historical Indian stock market data into actionable investment intelligence using Machine Learning, Deep Learning, Portfolio Optimization, and Quantitative Risk Analysis.
 
-![Python](https://img.shields.io/badge/Python-3.12-blue)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red)
-![License](https://img.shields.io/badge/License-MIT-green)
-
----
-##  Live Demo
- [Click here to view the Live Dashboard](https://nifty50-investment-platform-tettekpot9neqsrw84bevc.streamlit.app/)
+This project integrates market analytics, stock forecasting, portfolio construction, and risk evaluation into a unified investment intelligence platform focused on NIFTY-listed equities.
 
 ---
 
-##  Project Overview
+# Overview
 
-This platform provides:
--  **Exploratory Data Analysis** of 49 NIFTY-50 stocks (2000–2021)
--  **LSTM Deep Learning** model for stock price prediction
--  **Portfolio Optimization** for 3 investor profiles
--  **Risk Assessment** with Sharpe Ratio, VaR, Drawdown
--  **Explainability Module** with BUY/SELL/HOLD signals
--  **Interactive Streamlit Dashboard**
+The platform enables investors, analysts, and researchers to:
+
+- Analyze historical stock market performance
+- Explore sector-wise trends and market behavior
+- Perform technical indicator analysis
+- Forecast stock prices using LSTM networks
+- Construct optimized investment portfolios
+- Evaluate portfolio risk quantitatively
+- Compare multiple investment strategies
+- Visualize financial intelligence through an interactive dashboard
+
+The system leverages historical NSE market data spanning multiple years and covers **47 actively traded NIFTY stocks** after preprocessing and data quality filtering.
 
 ---
 
-##  Project Structure
-```
-nifty50-investment-platform/
-│
-├── app/
-│   └── dashboard.py
-├── data/
-│   ├── raw/stocks/
-│   │   └── stock_metadata.csv
-│   └── processed/
-│       ├── all_stocks_featured.csv
-│       ├── portfolio_weights.csv
-│       ├── portfolio_risk.csv
-│       ├── risk_metrics.csv
-│       └── hdfcbank_predictions.csv
-├── notebooks/
-│   ├── 01_EDA.ipynb
-│   ├── 02_feature_engineering.ipynb
-│   ├── 03_stock_predictor.ipynb
-│   ├── 04_portfolio_construction.ipynb
-│   └── 05_risk_assessment.ipynb
-├── outputs/
-│   └── (16 chart PNG files)
-├── src/
-│   ├── data_loader.py
-│   ├── features.py
-│   ├── models.py
-│   ├── portfolio.py
-│   └── risk.py
-├── models/
-│   └── lstm_hdfcbank.keras
-├── Technical_Report.pdf
-├── runtime.txt
-├── requirements.txt
-└── README.md
-```
+# Key Functionalities
+
+## Market Analytics
+- Historical analysis of NIFTY-50 companies
+- Sector-wise performance exploration
+- Price trend visualization
+- Volatility and return analysis
+
+## Technical Analysis
+Includes major trading indicators such as:
+- RSI
+- MACD
+- Bollinger Bands
+- Moving Averages
+
+## Deep Learning Forecasting
+- LSTM-based stock prediction model
+- Sequential time-series forecasting
+- Actual vs predicted trend visualization
+
+## Portfolio Optimization
+Three investment strategies:
+- Conservative
+- Balanced
+- Aggressive
+
+Features:
+- Weight allocation
+- Return simulation
+- Portfolio comparison
+
+## Financial Risk Modeling
+Risk evaluation using:
+- Sharpe Ratio
+- Value at Risk (VaR)
+- Maximum Drawdown
+- Volatility Metrics
+
+## Explainable Investment Signals
+- BUY recommendations
+- SELL indications
+- HOLD suggestions
+- Feature-based interpretation system
+
 ---
 
-##  Getting Started
+# Technology Stack
 
-### Prerequisites
-- Python 3.12+
-- Git
+| Category | Technologies |
+|-----------|-------------|
+| Programming Language | Python 3.12 |
+| Deep Learning | TensorFlow, Keras |
+| Machine Learning | Scikit-learn |
+| Data Processing | Pandas, NumPy |
+| Statistical Analysis | Statsmodels |
+| Optimization | SciPy |
+| Technical Indicators | TA-Lib |
+| Visualization | Plotly, Matplotlib, Seaborn |
+| Dashboard | Streamlit |
 
-### 1. Clone the Repository
+---
+
+# nstallation & Setup
+
+## Clone Repository
+
 ```bash
 git clone https://github.com/KanishkaGupta28/nifty50-investment-platform.git
+
 cd nifty50-investment-platform
 ```
 
-### 2. Create Virtual Environment
+---
+
+## Create Virtual Environment
+
+### Windows
+
 ```bash
 python -m venv venv
 
-# Windows
 venv\Scripts\activate
+```
 
-# Mac/Linux
+### Linux / macOS
+
+```bash
+python -m venv venv
+
 source venv/bin/activate
 ```
 
-### 3. Install Dependencies
+---
+
+## Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Download Dataset
-Download the NIFTY-50 dataset from Kaggle:
-- [Primary Dataset](https://www.kaggle.com/datasets/rohanrao/nifty50-stock-market-data/data)
-- [Additional Dataset](https://www.kaggle.com/datasets/stoicstatic/india-stock-data-nse-1990-2020)
+---
 
-Place stock CSV files in `data/raw/stocks/` and index files in `data/raw/indices/`
+# Dataset Setup
 
-### 5. Run Notebooks in Order
+Download datasets from Kaggle:
+
+### Primary Dataset
+
+https://www.kaggle.com/datasets/rohanrao/nifty50-stock-market-data/data
+
+### Additional Dataset
+
+https://www.kaggle.com/datasets/stoicstatic/india-stock-data-nse-1990-2020
+---
+
+# Notebook Execution Workflow
+
+Launch Jupyter Notebook:
+
 ```bash
 jupyter notebook
 ```
-Run notebooks in this order:
-1. `01_EDA.ipynb`
-2. `02_feature_engineering.ipynb`
-3. `03_stock_predictor.ipynb`
-4. `04_portfolio_construction.ipynb`
-5. `05_risk_assessment.ipynb`
 
-### 6. Launch Dashboard
+Run notebooks sequentially:
+
+| Step | Notebook | Objective |
+|--------|----------|----------|
+| 1 | 01_EDA.ipynb | Exploratory Data Analysis |
+| 2 | 02_feature_engineering.ipynb | Technical Feature Engineering |
+| 3 | 03_stock_predictor.ipynb | LSTM Training & Forecasting |
+| 4 | 04_portfolio.ipynb | Portfolio Optimization |
+| 5 | 05_risk_assessment.ipynb | Risk Analytics |
+
+---
+
+# Running the Dashboard
+
+Start Streamlit:
+
 ```bash
-cd app
-python -m streamlit run dashboard.py
+python -m streamlit run app/dashboard.py 
 ```
 
-Open browser at `http://localhost:8501`
+Open in browser:
+
+```text
+http://localhost:8501
+```
 
 ---
 
-##  Dashboard Features
+# Predictive Model Performance
 
-| Page | Description |
-|------|-------------|
-|  Home | Market overview, KPIs, sector analysis |
-|  Stock Analysis | Technical indicators, RSI, MACD, Bollinger Bands |
-|  Portfolio Builder | 3 investor profiles with growth simulation |
-|  Risk Assessment | Sharpe Ratio, VaR, Drawdown analysis |
-|  Price Predictor | LSTM predictions vs actual prices |
-|  Explainability | BUY/SELL/HOLD signals, feature importance |
+## HDFCBANK Forecasting Results
 
----
-
-##  Model Performance
-
-### LSTM Stock Price Predictor (HDFCBANK)
 | Metric | Value |
-|--------|-------|
+|----------|----------|
 | RMSE | ₹202.25 |
 | MAE | ₹159.43 |
 | R² Score | 0.7418 |
-| Direction Accuracy | 51.54% |
+| Directional Accuracy | 51.54% |
 
-### Model Comparison
+---
+
+## Model Comparison
+
 | Model | RMSE | R² Score |
-|-------|------|----------|
-| Linear Regression | ₹312.45 | 0.62 |
-| Random Forest | ₹245.80 | 0.74 |
-| **LSTM (Ours)** | **₹202.25** | **0.7418** |
+|---------|---------|---------|
+| Linear Regression | ₹67.83 | 0.9731 |
+| Random Forest | ₹164.64 | 0.8417 |
+| LSTM Network | ₹202.25 | 0.7418 |
 
 ---
 
-##  Portfolio Results
+# Portfolio Optimization Results
 
-| Profile | Annual Return | Risk | Sharpe Ratio |
-|---------|--------------|------|--------------|
-| Conservative | ~15% | ~18% | ~0.5 |
-| Balanced | ~22% | ~24% | ~0.67 |
-| Aggressive | ~28% | ~32% | ~0.69 |
+## Strategy Comparison
 
----
-
-##  Risk Metrics (Key Findings)
-
-- **Best Sharpe Ratio:** BAJAJFINSV (0.89)
-- **Most Volatile:** BAJFINANCE
-- **Least Volatile:** POWERGRID
-- **Best Total Return:** BAJAJFINSV (+2019%)
+| Strategy | Expected Annual Return | Annual Risk | Sharpe Ratio |
+|-----------|----------------------|------------|--------------|
+| Conservative | 20.2% | 15.6% | 0.91 |
+| Balanced | 28.3% | 19.3% | 1.15 |
+| Aggressive | 33.8% | 26.6% | 1.05 |
 
 ---
 
-##  Tech Stack
+## Major Holdings in Optimized Portfolio
 
-| Category | Tools |
-|----------|-------|
-| Language | Python 3.12 |
-| Deep Learning | TensorFlow, Keras |
-| Data Processing | Pandas, NumPy |
-| Visualization | Plotly, Matplotlib, Seaborn |
-| Dashboard | Streamlit |
-| ML Models | Scikit-learn |
-| Optimization | SciPy |
-| Technical Indicators | TA Library |
+| Stock | Allocation |
+|----------|----------|
+| BAJAJFINSV | 19.46% |
+| BRITANNIA | 18.91% |
+| SHREECEM | 12.48% |
+| HINDUNILVR | 10.71% |
+| BAJFINANCE | 8.34% |
+| TITAN | 5.86% |
+| DRREDDY | 5.35% |
+| ADANIPORTS | 4.94% |
+| TCS | 2.95% |
+
+The **Balanced Portfolio** emerged as the most efficient allocation, delivering the highest risk-adjusted return among all tested strategies.
+---
+
+# Future Enhancements
+
+- Transformer-Based Stock Forecasting
+- Reinforcement Learning Portfolio Allocation
+- Real-Time NSE Data Integration
+- News Sentiment Analysis
+- Explainable AI for Investment Decisions
+- Automated Portfolio Rebalancing
+- Multi-Asset Portfolio Support
 
 ---
 
-##  Requirements
-```
-See `requirements.txt` for full list. Key dependencies:
-pandas
-numpy
-tensorflow
-scikit-learn
-streamlit
-plotly
-scipy
-ta
-matplotlib
-seaborn
-statsmodels
-```
----
+# Project Team
 
-##  Key Insights
+<div align="center">
 
-1. **BAJAJFINSV** delivered the best risk-adjusted returns (Sharpe: 0.89)
-2. **Financial Services** sector dominates NIFTY-50 with 9 companies
-3. **2008 and 2020** caused the largest market drawdowns
-4. **Moving Averages** are the strongest predictors of stock price
-5. **Long-term investing** works — NIFTY-50 grew 190% overall
-6. **POWERGRID** is the safest stock with lowest volatility
+| Team Member | Enrollment ID |
+|------------|---------------|
+| **Sanchita Gupta** | `23119040` |
+| **Harsh Gupta** | `23113062` |
+
+</div>
 
 ---
-## Team Members
 
-| Name | Enrollment No. |
-|------|---------------|
-| Kanishka Gupta | (23118037) |
-| Anurag Sain | (23115018) |
- 

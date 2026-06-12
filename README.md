@@ -90,7 +90,7 @@ Risk evaluation using:
 ## Clone Repository
 
 ```bash
-git clone https://github.com/KanishkaGupta28/nifty50-investment-platform.git
+git clone https://github.com/Sanchita-Gupta06/Data-Driven-Investment-Intelligence-Using-NIFTY-50-Market-Data.git
 
 cd nifty50-investment-platform
 ```

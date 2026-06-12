@@ -46,7 +46,7 @@ The system leverages historical NSE market data spanning multiple years and cove
 ```bash
 git clone https://github.com/Sanchita-Gupta06/Data-Driven-Investment-Intelligence-Using-NIFTY-50-Market-Data.git
 
-cd nifty50-investment-platform
+cd Data-Driven-Investment-Intelligence-Using-NIFTY-50-Market-Data
 ```
 
 ---

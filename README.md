@@ -177,7 +177,6 @@ http://localhost:8501
 | ADANIPORTS | 4.94% |
 | TCS | 2.95% |
 
-The **Balanced Portfolio** emerged as the most efficient allocation, delivering the highest risk-adjusted return among all tested strategies.
 ---
 
 # Future Enhancements
@@ -195,6 +194,7 @@ The **Balanced Portfolio** emerged as the most efficient allocation, delivering 
 # Project Team
 
 **Sanchita Gupta** (Enrollment ID: 23119040)
+
 **Harsh Gupta** (Enrollment ID: 23113062)
 
 ---

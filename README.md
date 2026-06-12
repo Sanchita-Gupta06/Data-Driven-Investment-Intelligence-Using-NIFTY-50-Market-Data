@@ -194,14 +194,8 @@ The **Balanced Portfolio** emerged as the most efficient allocation, delivering 
 
 # Project Team
 
-<div align="center">
-
-| Team Member | Enrollment ID |
-|------------|---------------|
-| **Sanchita Gupta** | `23119040` |
-| **Harsh Gupta** | `23113062` |
-
-</div>
+**Sanchita Gupta** (Enrollment ID: 23119040)
+**Harsh Gupta** (Enrollment ID: 23113062)
 
 ---
 

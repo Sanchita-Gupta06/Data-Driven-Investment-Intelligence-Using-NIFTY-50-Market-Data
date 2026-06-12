@@ -78,19 +78,17 @@ pip install -r requirements.txt
 ```
 
 ---
-
-# Dataset Setup
+## Dataset Setup
 
 Download datasets from Kaggle:
 
 ### Primary Dataset
 
-https://www.kaggle.com/datasets/rohanrao/nifty50-stock-market-data/data
+[Kaggle NIFTY-50 Stock Market Data](https://www.kaggle.com/datasets/rohanrao/nifty50-stock-market-data/data)
 
 ### Additional Dataset
 
-https://www.kaggle.com/datasets/stoicstatic/india-stock-data-nse-1990-2020
----
+[Kaggle India Stock Data (1990–2020)](https://www.kaggle.com/datasets/stoicstatic/india-stock-data-nse-1990-2020)
 
 # Notebook Execution Workflow
 
